@@ -1,0 +1,31 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body
+{
+    background:#101010;
+    color:white;
+    overflow-x:hidden;
+    font-family:Arial;
+}
+.content
+{
+    position: relative;
+
+    min-height: 120vh;
+    padding: 100px;
+    background: #0b0072;
+}
+.contentText
+{
+    position: absolute;
+    left: 175px;
+    top: 200px;
+}
+.contentBorder
+{
+    display: block;
+    margin: auto;
+}

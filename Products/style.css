@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body
+{
+    background:#101010;
+    color:white;
+    overflow-x:hidden;
+    font-family:Arial;
+}
+.content
+{
+    position: relative;
+
+    min-height: 120vh;
+    padding: 10vh;
+    background: #0b0072;
+    
+}
+.contentText
+{
+    position: absolute;
+    left: 6vw;
+    top: 20vh;
+}
+.contentBorder
+{
+    display: block;
+    margin: auto;
+}
+.airPhone
+{
+    padding: 10vh;
+    width: 87.3vw;
+    height: 50vh;
+    background-color: white;
+    
+    animation: flyUp 1s ease-out;
+}
+.APImg
+{
+    display: flex;
+    position: relative;
+    left: 65vw;
+    bottom: 25vh;
+}
+.flavouredAir
+{
+    padding: 10vh;
+    width: 87.3vw;
+    height: 50vh;
+    background-color: purple;
+    
+    animation: flyUp 1.5s ease-out;
+}
+.liquidHam
+{
+    padding: 10vh;
+    width: 87.3vw;
+    height: 50vh;
+    background-color: #D89A8E;
+    
+    animation: flyUp 2s ease-out;
+}
+.LHImg
+{
+    display: flex;
+    position: relative;
+    left: 50vw;
+    bottom: 20vh;
+}
+.elbowRage
+{
+    padding: 10vh;
+    width: 87.3vw;
+    height: 50vh;
+    background-color: yellow;
+    
+    animation: flyUp 2.5s ease-out;
+}
+@keyframes flyUp
+{
+    from
+    {
+        transform: translatex(100vh);
+        opacity: 0;
+    }
+
+    to
+    {
+        transform: translatex(0);
+        opacity: 1;
+    }
+}
